@@ -1,5 +1,4 @@
-# Features
-## Program
+# Program
 The program itself is a Windows Forms application that is written in C#. The structure of the program is loosely based on the Document/View pattern used in MFC or Borland OWL from back in the day.
 ## Frame Window
 * Has a menu bar with New/Open/Save/Save As/Close
